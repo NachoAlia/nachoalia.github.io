@@ -272,11 +272,15 @@ la URL vieja. Lo más seguro es dejar la vieja redirigiendo durante unos meses.
 
 ### Agregar una app al inicio
 
-En `index.html` y en `en/index.html`, dentro de la sección `#apps`, hay un bloque
-`<article class="card app-card is-placeholder">` con un comentario que explica los
-cuatro valores a reemplazar: el ícono, el nombre, la descripción y el link de Play.
-Sacale la clase `is-placeholder` y el `aria-disabled` del botón. Las tarjetas que
-sobren se borran eliminando el `<article>` entero.
+En `index.html` y en `en/index.html`, dentro de la sección `#apps`, al final de las
+tarjetas hay un comentario con la plantilla: copiá cualquier `<article class="card
+app-card">` de arriba y reemplazá los cuatro valores: el ícono, el nombre, la
+descripción y el link de Play. Una tarjeta se borra eliminando el `<article>` entero.
+
+Si la app todavía no está publicada, agregale la clase `is-placeholder` al `<article>`
+y dejá el botón como `<a class="btn btn-sm" href="#" aria-disabled="true">Próximamente</a>`:
+se dibuja con borde punteado y texto apagado. Al publicarla, sacá la clase y poné el
+botón `btn-primary` con el link de Play.
 
 El ícono va en `assets/img/apps/`, PNG de 256×256.
 

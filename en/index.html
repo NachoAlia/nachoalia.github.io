@@ -131,22 +131,20 @@
         </article>
 
         <!-- App card template: copy any <article> above and replace the icon, the <h3>,
-             the .app-desc and the Play link. While an app is unpublished keep the
-             "is-placeholder" class and the aria-disabled button, as in PDFsway Convert;
-             drop both and add the Play link once it is live. -->
-        <!-- PDFsway Convert: once it is live on Play, drop the "is-placeholder" class and
-             replace the button with:
-             <a class="btn btn-sm btn-primary"
-                href="https://play.google.com/store/apps/details?id=com.pdfsway.convert"
-                rel="noopener">View on Google Play</a> -->
-        <article class="card app-card is-placeholder">
+             the .app-desc and the Play link. While an app is unpublished add the
+             "is-placeholder" class and use <a class="btn btn-sm" href="#"
+             aria-disabled="true">Coming soon</a>; drop the class and add the
+             btn-primary Play link once it is live. -->
+        <article class="card app-card">
           <img class="app-icon" src="/assets/img/apps/pdfsway-convert.png"
                alt="PDFsway Convert icon" width="56" height="56" loading="lazy">
           <h3>PDFsway Convert</h3>
           <p class="app-desc">Turns photos and screenshots into a tidy PDF, and reads the text
              in them. Everything is processed inside the phone, with nothing uploaded.</p>
           <p class="app-meta">com.pdfsway.convert</p>
-          <p style="margin:0"><a class="btn btn-sm" href="#" aria-disabled="true">Coming soon</a></p>
+          <p style="margin:0"><a class="btn btn-sm btn-primary"
+               href="https://play.google.com/store/apps/details?id=com.pdfsway.convert"
+               rel="noopener">View on Google Play</a></p>
         </article>
 
       </div>

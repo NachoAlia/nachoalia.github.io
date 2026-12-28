@@ -199,16 +199,12 @@
                2. <h3>           -> el nombre de la app
                3. .app-desc      -> una o dos oraciones
                4. href del botón -> el link de Google Play (id= tu package name)
-             Mientras la app no esté publicada, dejale la clase "is-placeholder" al
-             <article> y el botón con aria-disabled, como en PDFsway Convert; al
-             publicarla, quitá las dos cosas y poné el link de Play.
+             Mientras la app no esté publicada, agregale la clase "is-placeholder" al
+             <article> y dejá el botón como <a class="btn btn-sm" href="#"
+             aria-disabled="true">Próximamente</a>; al publicarla, quitá la clase y
+             poné el botón btn-primary con el link de Play.
              ====================================================================== -->
-        <!-- PDFsway Convert: al publicarla en Play, borrá la clase "is-placeholder" y
-             reemplazá el botón por:
-             <a class="btn btn-sm btn-primary"
-                href="https://play.google.com/store/apps/details?id=com.pdfsway.convert"
-                rel="noopener">Ver en Google Play</a> -->
-        <article class="card app-card is-placeholder">
+        <article class="card app-card">
           <img class="app-icon" src="/assets/img/apps/pdfsway-convert.png"
                alt="Ícono de PDFsway Convert" width="56" height="56" loading="lazy">
           <h3>PDFsway Convert</h3>
@@ -218,7 +214,9 @@
           </p>
           <p class="app-meta">com.pdfsway.convert</p>
           <p style="margin:0">
-            <a class="btn btn-sm" href="#" aria-disabled="true">Próximamente</a>
+            <a class="btn btn-sm btn-primary"
+               href="https://play.google.com/store/apps/details?id=com.pdfsway.convert"
+               rel="noopener">Ver en Google Play</a>
           </p>
         </article>
 
