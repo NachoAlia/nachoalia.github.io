@@ -114,9 +114,26 @@
           </p>
         </article>
 
-        <!-- App card template: copy this <article>, replace the icon, the <h3>, the
-             .app-desc and the Play link, then remove the "is-placeholder" class and the
-             aria-disabled attribute. Delete spare cards by removing the whole <article>. -->
+        <article class="card app-card">
+          <img class="app-icon" src="/assets/img/apps/la-batalla-anotador.png"
+               alt="La Batalla Anotador app icon" width="56" height="56" loading="lazy">
+          <h3>La Batalla Anotador</h3>
+          <p class="app-desc">
+            A scorer for the card game La Batalla. It records the bids in order, works out
+            the points, and keeps each player's history and statistics.
+          </p>
+          <p class="app-meta">com.labatalla.app</p>
+          <p style="margin:0">
+            <a class="btn btn-sm btn-primary"
+               href="https://play.google.com/store/apps/details?id=com.labatalla.app"
+               rel="noopener">View on Google Play</a>
+          </p>
+        </article>
+
+        <!-- App card template: copy any <article> above and replace the icon, the <h3>,
+             the .app-desc and the Play link. While an app is unpublished keep the
+             "is-placeholder" class and the aria-disabled button, as in PDFsway Convert;
+             drop both and add the Play link once it is live. -->
         <!-- PDFsway Convert: once it is live on Play, drop the "is-placeholder" class and
              replace the button with:
              <a class="btn btn-sm btn-primary"
@@ -129,15 +146,6 @@
           <p class="app-desc">Turns photos and screenshots into a tidy PDF, and reads the text
              in them. Everything is processed inside the phone, with nothing uploaded.</p>
           <p class="app-meta">com.pdfsway.convert</p>
-          <p style="margin:0"><a class="btn btn-sm" href="#" aria-disabled="true">Coming soon</a></p>
-        </article>
-
-        <article class="card app-card is-placeholder">
-          <img class="app-icon" src="/assets/img/apps/app-icon-placeholder.svg"
-               alt="" width="56" height="56" loading="lazy">
-          <h3>[App name]</h3>
-          <p class="app-desc">[Short description: what the app solves, in one or two sentences.]</p>
-          <p class="app-meta">[com.nachoalia.yourapp]</p>
           <p style="margin:0"><a class="btn btn-sm" href="#" aria-disabled="true">Coming soon</a></p>
         </article>
 
